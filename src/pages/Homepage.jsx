@@ -7,9 +7,7 @@ export default function Homepage() {
         check out the list of pokemons we've found so far
       </p>
       <Link to="/pokemons">
-        <button className="p-4 border rounded-lg border-slate-300 hover:bg-red-400 transition-all">
-          GO TO POKEMONS LIST
-        </button>
+        <button className="btn-red">GO TO POKEMONS LIST</button>
       </Link>
     </div>
   )
